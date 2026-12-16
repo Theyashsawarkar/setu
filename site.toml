@@ -9,3 +9,23 @@ logo = "assets/logo.svg"
 shloka = "यस्मिन्द्यौः पृथिवी चान्तरिक्षमोतं मनः सह प्राणैश्च सर्वैः ।\nतमेवैकं जानथ आत्मानमन्या वाचो विमुञ्चथामृतस्यैष सेतुः ॥"
 shloka_meaning = "In that one, sky and earth and all between are woven: know it alone, for this is the bridge to the deathless."
 shloka_source = "Muṇḍaka Upaniṣad 2.2.5"
+
+# the home page (scripts/build-site.py): the pitch and three ideas
+lead = "Bluetooth, with every battery."
+more = "setu is Bluetooth for Vyom: connected devices first, earbuds with left, right and the case each on their own, nearby devices closest first, and pairing as a step of its own."
+still = "assets/tour/still.webp"   # the panel alone, on M82 (until its tour is made)
+
+[[ideas]]
+title = "Earbuds, each side"
+text = "Left, right and the case, each with its battery."
+icon = "eye"
+
+[[ideas]]
+title = "Closest first"
+text = "Nearby devices sorted by how near they are."
+icon = "live"
+
+[[ideas]]
+title = "Errors say why"
+text = "When a device won't connect, it tells you what went wrong."
+icon = "shield"
