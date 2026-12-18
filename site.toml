@@ -29,3 +29,33 @@ icon = "live"
 title = "Errors say why"
 text = "When a device won't connect, it tells you what went wrong."
 icon = "shield"
+
+# the tour on the home page (made by ~/dotfiles/tour: make.sh setu /home/yash/.cache/vayu-tours/wt-pub/setu); times in seconds
+[tour]
+len = 32
+label = "A 32 second tour of setu: earbuds, side by side, every device, its battery, find one by name"
+
+[[tour.chapters]]
+t = 0
+name = "setu"
+keys = []
+
+[[tour.chapters]]
+t = 6.0
+name = "Earbuds, side by side"
+keys = ["Super", "Shift", "B"]
+
+[[tour.chapters]]
+t = 11.6
+name = "Every device, its battery"
+keys = ["j", "k"]
+
+[[tour.chapters]]
+t = 16.8
+name = "Find one by name"
+keys = ["/"]
+
+[[tour.chapters]]
+t = 27.2
+name = "Install"
+keys = []
